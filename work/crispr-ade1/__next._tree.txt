@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1rxrujd_yqleh.css","style"]
+:HL["/_next/static/chunks/3tbuecfty_d7n.css","style"]
 :HL["/_next/static/media/5570176dae2c6726.p.0irp91g8mk-b7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/40tmnkwa7ii2s.css","style"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"crispr-ade1","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":262240,"c":"$Q2"}]]
-0:{"b":"xa0mXiTXEVsSVVZmvlS8q","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"a_JgSZFxLZoCrxtwMWNDE","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
