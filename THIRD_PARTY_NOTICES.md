@@ -1,6 +1,6 @@
 # Third-party notices
 
-The color palette, the motion in `app/motion.css` and `components/SmoothScroll.tsx` are adapted from 8B's Inertia template
+The color token structure, the motion in `app/motion.css` and `components/SmoothScroll.tsx` are adapted from 8B's Inertia template
 (https://github.com/8bsite/motion-design-studio-website-template), used under this license:
 
 ```
@@ -26,3 +26,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+The DNA strand on the homepage is drawn with three.js (https://threejs.org), under the same MIT License terms:
+Copyright © 2010-2026 three.js authors
